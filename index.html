@@ -1,0 +1,578 @@
+<!--
+AF - Avaliação Final - Linguagens de Programação
+Tema do Projeto: Saúde e Esporte
+Projeto: VitalFit
+
+Nome: Nicolas Santos
+RA: 251218
+Turma: SPAS044TSN1 - 3º Semestre
+
+Professor: Abimael de Oliveira
+Data de entrega: 07/06
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VitalFit | Saúde e Esporte</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+
+            <div class="container">
+
+                <a class="navbar-brand fw-bold" href="index.html">
+
+                    <i class="bi bi-heart-pulse-fill"></i>
+                    VitalFit
+
+                </a>
+
+                <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse"
+                    id="menuPrincipal">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+
+                            <a class="nav-link active"
+                                href="index.html">
+
+                                Home
+
+                            </a>
+
+                        </li>
+
+                        <li class="nav-item">
+
+                            <a class="nav-link"
+                                href="galeria.html">
+
+                                Galeria
+
+                            </a>
+
+                        </li>
+
+                        <li class="nav-item">
+
+                            <a class="nav-link"
+                                href="contato.html">
+
+                                Contato
+
+                            </a>
+
+                        </li>
+
+                        <li class="nav-item">
+
+                            <button id="btnTema"
+                                class="btn btn-outline-success ms-lg-3">
+
+                                🌙 Tema
+
+                            </button>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- MAIN -->
+
+    <main>
+
+        <!-- CARROSSEL -->
+
+        <section class="hero">
+
+            <div id="carouselHome"
+                class="carousel slide"
+                data-bs-ride="carousel">
+
+                <!-- INDICADORES -->
+
+                <div class="carousel-indicators">
+
+                    <button type="button"
+                        data-bs-target="#carouselHome"
+                        data-bs-slide-to="0"
+                        class="active"></button>
+
+                    <button type="button"
+                        data-bs-target="#carouselHome"
+                        data-bs-slide-to="1"></button>
+
+                    <button type="button"
+                        data-bs-target="#carouselHome"
+                        data-bs-slide-to="2"></button>
+
+                </div>
+
+                <!-- IMAGENS -->
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+
+                        <img src="./img/img1.jpeg"
+                            class="d-block w-100 banner-img"
+                            alt="Pessoa correndo ao ar livre">
+
+                        <div class="carousel-caption">
+
+                            <h2>Movimente seu Corpo</h2>
+
+                            <p>
+                                Exercícios físicos melhoram a saúde,
+                                energia e qualidade de vida.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="carousel-item">
+
+                        <img src="./img/img2.webp"
+                            class="d-block w-100 banner-img"
+                            alt="Pessoa praticando musculação">
+
+                        <div class="carousel-caption">
+
+                            <h2>Fortaleça sua Saúde</h2>
+
+                            <p>
+                                Treinos regulares ajudam na prevenção
+                                de diversas doenças.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="carousel-item">
+
+                        <img src="./img/img3.jpg"
+                            class="d-block w-100 banner-img"
+                            alt="Grupo praticando atividade física">
+
+                        <div class="carousel-caption">
+
+                            <h2>Viva Melhor</h2>
+
+                            <p>
+                                Adote hábitos saudáveis e transforme
+                                sua rotina.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CONTROLES -->
+
+                <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#carouselHome"
+                    data-bs-slide="prev">
+
+                    <span class="carousel-control-prev-icon"></span>
+
+                </button>
+
+                <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#carouselHome"
+                    data-bs-slide="next">
+
+                    <span class="carousel-control-next-icon"></span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- APRESENTAÇÃO -->
+
+        <section class="container py-5">
+
+            <article class="text-center">
+
+                <h1 class="titulo-principal mb-4">
+                    Bem-vindo ao VitalFit
+                </h1>
+
+                <p class="lead">
+
+                    O VitalFit é um portal dedicado à saúde,
+                    qualidade de vida e esporte.
+
+                    Aqui você encontra dicas de exercícios,
+                    bem-estar, modalidades esportivas,
+                    alimentação saudável e novidades do
+                    universo fitness.
+
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- DESTAQUES -->
+
+        <section class="container py-5">
+
+            <h2 class="text-center mb-5">
+
+                Áreas em Destaque
+
+            </h2>
+
+            <div class="row g-4">
+
+                <article class="col-md-4">
+
+                    <div class="card card-personalizado h-100">
+
+                        <div class="card-body text-center">
+
+                            <i class="bi bi-heart-pulse-fill icone-home"></i>
+
+                            <h3 class="mt-3">
+
+                                Saúde
+
+                            </h3>
+
+                            <p>
+
+                                Cuidados essenciais para manter
+                                corpo e mente saudáveis.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <article class="col-md-4">
+
+                    <div class="card card-personalizado h-100">
+
+                        <div class="card-body text-center">
+
+                            <i class="bi bi-bicycle icone-home"></i>
+
+                            <h3 class="mt-3">
+
+                                Esporte
+
+                            </h3>
+
+                            <p>
+
+                                Conheça modalidades esportivas
+                                e seus benefícios.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <article class="col-md-4">
+
+                    <div class="card card-personalizado h-100">
+
+                        <div class="card-body text-center">
+
+                            <i class="bi bi-activity icone-home"></i>
+
+                            <h3 class="mt-3">
+
+                                Performance
+
+                            </h3>
+
+                            <p>
+
+                                Dicas para melhorar desempenho
+                                físico e resistência.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ESTATÍSTICAS -->
+
+        <section class="estatisticas">
+
+            <div class="container">
+
+                <div class="area-estatisticas">
+
+                    <div>
+
+                        <h3>120+</h3>
+                        <p>Exercícios</p>
+
+                    </div>
+
+                    <div>
+
+                        <h3>80+</h3>
+                        <p>Artigos</p>
+
+                    </div>
+
+                    <div>
+
+                        <h3>35+</h3>
+                        <p>Modalidades</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- BENEFÍCIOS -->
+
+        <section class="container py-5">
+
+            <h2 class="text-center mb-5">
+
+                Benefícios da Atividade Física
+
+            </h2>
+
+            <div class="row g-4">
+
+                <article class="col-md-3">
+
+                    <div class="card h-100 card-personalizado">
+
+                        <div class="card-body">
+
+                            <h4>❤️ Coração</h4>
+
+                            <p>
+                                Melhora o sistema cardiovascular.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <article class="col-md-3">
+
+                    <div class="card h-100 card-personalizado">
+
+                        <div class="card-body">
+
+                            <h4>🧠 Mente</h4>
+
+                            <p>
+                                Reduz estresse e ansiedade.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <article class="col-md-3">
+
+                    <div class="card h-100 card-personalizado">
+
+                        <div class="card-body">
+
+                            <h4>💪 Força</h4>
+
+                            <p>
+                                Aumenta resistência muscular.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <article class="col-md-3">
+
+                    <div class="card h-100 card-personalizado">
+
+                        <div class="card-body">
+
+                            <h4>😴 Sono</h4>
+
+                            <p>
+                                Contribui para noites melhores.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CTA -->
+
+        <section class="container text-center py-5">
+
+            <h2>
+
+                Conheça Mais Conteúdos
+
+            </h2>
+
+            <p>
+
+                Veja nossa galeria com esportes,
+                exercícios e dicas de saúde.
+
+            </p>
+
+            <a href="galeria.html"
+                class="btn btn-success btn-lg">
+
+                Explorar Galeria
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="rodape">
+
+        <div class="container">
+
+            <p><strong>VitalFit</strong></p>
+
+            <p>
+                Nome: Nicolas Santos
+            </p>
+
+            <p>
+                RA: 251218
+            </p>
+
+            <p>
+                Turma: SPAS044TSN1 - 3º Semestre
+            </p>
+
+            <p>
+                Disciplina: Linguagens de Programação
+            </p>
+
+            <div class="links-footer">
+
+                <a href="index.html">Home</a>
+                |
+                <a href="galeria.html">Galeria</a>
+                |
+                <a href="contato.html">Contato</a>
+
+            </div>
+
+            <p class="mt-3">
+
+                © 2026 - Projeto acadêmico sem fins comerciais.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- BOTÃO TOPO -->
+
+    <button id="btnTopo"
+        class="btn-topo">
+
+        ↑
+
+    </button>
+
+    <!-- Bootstrap -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JS -->
+
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>

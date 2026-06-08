@@ -1,0 +1,358 @@
+/*
+AF - Avaliação Final - Linguagens de Programação
+Tema do Projeto: Saúde e Esporte
+Projeto: VitalFit
+
+Nome: Nicolas Santos
+RA: 251218
+Turma: SPAS044TSN1 - 3º Semestre
+
+Professor: Abimael de Oliveira
+Data de entrega: 07/06
+*/
+
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ==========================
+   VARIÁVEIS
+========================== */
+
+:root{
+    --off-white:#FAF9F6;
+    --verde:#7BC47F;
+    --verde-hover:#5ea863;
+    --azul:#8EC5FC;
+    --cinza:#EAEAEA;
+    --texto:#333333;
+    --branco:#ffffff;
+}
+
+/* ==========================
+   GERAL
+========================== */
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: var(--off-white);
+    color: var(--texto);
+    padding-top:75px;
+    line-height:1.6;
+    transition:.3s;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+section{
+    padding:40px 0;
+}
+
+a{
+    text-decoration:none;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar-brand{
+    color:var(--verde) !important;
+    font-size:1.5rem;
+}
+
+.nav-link{
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:var(--verde) !important;
+}
+
+/* ==========================
+   CARROSSEL
+========================== */
+
+.banner-img{
+    height:650px;
+    object-fit:cover;
+    filter:brightness(.65);
+}
+
+.carousel-caption{
+    bottom:25%;
+}
+
+.carousel-caption h2{
+    font-size:3rem;
+    font-weight:bold;
+}
+
+.carousel-caption p{
+    font-size:1.2rem;
+}
+
+/* ==========================
+   TÍTULOS
+========================== */
+
+.titulo-principal{
+    font-size:2.5rem;
+    font-weight:bold;
+
+    background:linear-gradient(
+        90deg,
+        var(--verde),
+        var(--azul)
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+/* ==========================
+   ÍCONES
+========================== */
+
+.icone-home{
+    font-size:4rem;
+    color:var(--verde);
+}
+
+/* ==========================
+   CARDS
+========================== */
+
+.card{
+    border:none;
+    overflow:hidden;
+}
+
+.card-personalizado{
+    transition:.3s;
+}
+
+.card-personalizado:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+.card img{
+    transition:.4s;
+}
+
+.card img:hover{
+    transform:scale(1.08);
+}
+
+.card-destaque-js{
+    transform:scale(1.03);
+}
+
+/* ==========================
+   ESTATÍSTICAS
+========================== */
+
+.estatisticas{
+    background:linear-gradient(
+        135deg,
+        var(--verde),
+        var(--azul)
+    );
+
+    color:white;
+}
+
+.area-estatisticas{
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    flex-wrap:wrap;
+    text-align:center;
+}
+
+.area-estatisticas h3{
+    font-size:3rem;
+    font-weight:bold;
+}
+
+/* ==========================
+   REDES
+========================== */
+
+.redes-sociais{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.redes-sociais a{
+    color:var(--verde);
+    font-size:2rem;
+    transition:.3s;
+}
+
+.redes-sociais a:hover{
+    transform:scale(1.2);
+}
+
+/* ==========================
+   BOTÕES
+========================== */
+
+.btn-success{
+    background-color:var(--verde);
+    border:none;
+}
+
+.btn-success:hover{
+    background-color:var(--verde-hover);
+}
+
+.btn-outline-success{
+    border-color:var(--verde);
+    color:var(--verde);
+}
+
+.btn-outline-success:hover{
+    background:var(--verde);
+    border-color:var(--verde);
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.rodape{
+    background:#2d2d2d;
+    color:white;
+    text-align:center;
+    padding:40px 15px;
+    margin-top:40px;
+}
+
+.links-footer a{
+    color:white;
+    margin:0 5px;
+}
+
+.links-footer a:hover{
+    color:var(--verde);
+}
+
+/* ==========================
+   BOTÃO TOPO
+========================== */
+
+.btn-topo{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+
+    width:55px;
+    height:55px;
+
+    border:none;
+    border-radius:50%;
+
+    background:var(--verde);
+    color:white;
+
+    display:none;
+    cursor:pointer;
+
+    z-index:999;
+}
+
+.btn-topo.mostrar{
+    display:block;
+}
+
+/* ==========================
+   TEMA ESCURO
+========================== */
+
+.tema-escuro{
+    background:#121212;
+    color:#f1f1f1;
+}
+
+.tema-escuro .card{
+    background:#1f1f1f;
+    color:white;
+}
+
+.tema-escuro .navbar{
+    background:#181818 !important;
+}
+
+.tema-escuro .rodape{
+    background:#000;
+}
+
+/* ==========================
+   ANIMAÇÃO
+========================== */
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.card,
+section,
+h1,
+h2{
+    animation:aparecer .8s ease;
+}
+
+/* ==========================
+   RESPONSIVO
+========================== */
+
+@media(max-width:768px){
+
+    .banner-img{
+        height:350px;
+    }
+
+    .carousel-caption h2{
+        font-size:1.5rem;
+    }
+
+    .carousel-caption p{
+        font-size:.9rem;
+    }
+
+    .titulo-principal{
+        font-size:2rem;
+    }
+
+    .area-estatisticas{
+        flex-direction:column;
+        gap:25px;
+    }
+
+}
